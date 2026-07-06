@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake Account Detection</title>
+    <style>
+body{
+    background-color:#f0f8ff;
+    font-family:Arial, sans-serif;
+}
+</style>
+</head>
+<body style="padding-top:50px;">
+    <h1 style="text-align:center; color: blue; font-size:36px;">
+    Fake Social Media Account Detection
+</h1>
+
+
+    <form action="/predict" method="post"
+style="text-align:center; background:white; width:350px; margin:auto; padding:20px; border-radius:10px;">
+        Followers: <input type="number" name="followers" required><br><br>
+        Following: <input type="number" name="following" required><br><br>
+        Posts: <input type="number" name="posts" required><br><br>
+        Account Age: <input type="number" name="account_age" required><br><br>
+
+        <input type="submit" value="Check Account"
+style="padding:10px 20px; font-size:16px; background-color:blue; color:white; border:none; border-radius:5px;">
+    </form>
+
+    <h3 style="text-align:center; color:red;">
+    {{ prediction }}
+</h3>
+
+</body>
+</html>
