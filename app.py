@@ -27,7 +27,7 @@ def predict():
     else:
         output = "Genuine Account ✅"
 
-    return render_template("result.html", result=output)
+    return render_template("result.html", prediction_text=output)
 
 if __name__ == "__main__":
     app.run(debug=True)
